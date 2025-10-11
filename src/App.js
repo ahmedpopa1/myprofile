@@ -6,14 +6,19 @@ import { Skills } from "./components/Skills";
 import { Projects } from "./components/Projects";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
+import { Experience } from "./components/Experience";
+import { Certificates } from "./components/Certificates";
+
 
 function App() {
   return (
     <div className="App">
       <NavBar />
       <Banner />
-      <Skills />
       <Projects />
+      <Experience/>
+      <Certificates/>
+      <Skills />
       <Contact />
       <Footer />
     </div>

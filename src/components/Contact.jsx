@@ -3,6 +3,10 @@ import contactImg from "../assets/img/contact-img.svg";
 import "animate.css";
 import TrackVisibility from "react-on-screen";
 
+import navIcon1 from "../assets/img/nav-icon1.svg";
+import navIcon2 from "../assets/img/nav-icon2.svg";
+import navIcon3 from "../assets/img/nav-icon3.svg";
+
 export const Contact = () => {
   return (
     <section className="contact" id="connect">
@@ -20,7 +24,7 @@ export const Contact = () => {
                   <h3>
                     Hello! I'm Ahmed Mahmoud, a passionate developer with
                     expertise in building modern, responsive web applications
-                    And Mobile Applications. I enjoy solving challenging
+                    and mobile applications. I enjoy solving challenging
                     problems and creating intuitive designs. Feel free to reach
                     out if you have any questions or opportunities to
                     collaborate!
@@ -45,6 +49,7 @@ export const Contact = () => {
               )}
             </TrackVisibility>
           </Col>
+
           <Col size={12} md={6}>
             <TrackVisibility>
               {({ isVisible }) => (
@@ -64,14 +69,53 @@ export const Contact = () => {
                       Contact me on Gmail
                     </button>
                   </a>
+
                   <h2>My CV</h2>
                   <a
-                    href="https://drive.google.com/file/d/1tFUgMxnlyrZU42MNnfhSjPvcOD2gnHqM/view?usp=sharing"
+                    href="https://drive.google.com/file/d/1oBNWbSbg1IcsWhBYQC-75YwA9UvR4RMa/view?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     <button className="contact-gmail-btn">Click Here</button>
                   </a>
+
+                  <div className="social-icon mt-4">
+                    <a
+                      href="https://www.linkedin.com/in/ahmed-mahmoud-07625b306?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <img src={navIcon1} alt="LinkedIn" />
+                    </a>
+
+                    <a
+                      href="https://github.com/ahmedpopa1"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <img
+                        src="https://cdn-icons-png.flaticon.com/512/25/25231.png"
+                        alt="GitHub"
+                        className="github-icon"
+                      />
+                    </a>
+
+                    <a
+                      href="https://www.facebook.com/ahmed.popa.142?mibextid=ZbWKwL"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <img src={navIcon2} alt="Facebook" />
+                    </a>
+
+                    <a
+                      href="https://www.instagram.com/ahmedpopa_/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <img src={navIcon3} alt="Instagram" />
+                    </a>
+                  </div>
                 </div>
               )}
             </TrackVisibility>
